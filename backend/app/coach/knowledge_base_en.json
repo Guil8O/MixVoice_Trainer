@@ -1,0 +1,187 @@
+{
+  "crack": {
+    "label": "Pitch Crack (Sudden Pitch Jump)",
+    "symptom": "Vocal fold closure suddenly releases or jumps up an octave, causing a sharp pitch break.",
+    "cause": "From an SLS and vocal acoustics perspective, pulling chest muscle mass (TA) too heavily through the passaggio/bridge causes the folds to lose balance and release abruptly.",
+    "tips": [
+      "Starting two semitones below your bridge (passaggio), narrow your lips toward an 'oo (u)' vowel and lower volume by 20% to glide through lightly.",
+      "Sing the same phrase 3 times on 'nay' or an 'ng' nasal hum at reduced volume to keep light fold closure before returning to the lyrics.",
+      "As pitch rises, keep your chin slightly tucked and gently lift the soft palate to maintain a narrow, vertical resonance space."
+    ],
+    "recommended_exercise": "nay_bridge",
+    "safety_note": "When cracks repeat, do not push louder—always reduce volume and retry with lighter vocal fold closure."
+  },
+  "register_flip": {
+    "label": "Register Flip",
+    "symptom": "Pitch stays steady, but vocal density (H1-H2) abruptly flips into breathy falsetto or locks into heavy chest.",
+    "cause": "The balance between vocal fold adduction and breath pressure breaks down, making the handoff between TA (chest) and CT (head) muscles uneven.",
+    "tips": [
+      "Add an 'm' consonant ('mum') on the note right before the flip to maintain gentle front-of-fold closure as you ascend.",
+      "In front of a mirror, avoid pulling the mouth wide; slightly raise the cheeks and bridge through a narrow 'ee-eh' vowel.",
+      "On higher notes, release a steady, thin stream of air instead of blowing more breath pressure."
+    ],
+    "recommended_exercise": "five_tone",
+    "safety_note": "Avoid pressing your chin or the front of your neck down to stop a flip."
+  },
+  "flat": {
+    "label": "Flat Pitch (Under-Pitch)",
+    "symptom": "Average pitch falls more than 35 cents below the target note.",
+    "cause": "Loose vocal fold closure or an overly low first formant (F1) reduces acoustic support, causing pitch to sag underneath.",
+    "tips": [
+      "Brighten the vowel slightly toward 'eh' or 'ae', aiming the resonance against the hard palate just behind your upper teeth.",
+      "Avoid gasping before the note; hear the target pitch mentally for 0.5 seconds first, then place the onset right on center.",
+      "Rather than singing louder, find a gentle 'ng' hum resonance on the bridge of your nose first, then open into the vowel at the same pitch."
+    ],
+    "recommended_exercise": "five_tone",
+    "safety_note": "Do not lift your chin to reach higher pitch; keep your gaze slightly downward (~15°) to prevent larynx elevation."
+  },
+  "sharp": {
+    "label": "Sharp Pitch (Over-Pitch)",
+    "symptom": "Average pitch rises more than 35 cents above the target note.",
+    "cause": "An elevated larynx or excessive subglottal breath pressure increases vocal fold tension beyond the target frequency.",
+    "tips": [
+      "Drop both shoulders before starting the phrase and begin the first note with the relaxed throat feeling of an early yawn.",
+      "Slightly round the lips toward 'oh' or 'oo' to soften and center the tone.",
+      "Reduce volume to about 70% of your current level to release excess breath pressure and aim cleanly for the pitch line."
+    ],
+    "recommended_exercise": "octave_siren",
+    "safety_note": "If sharpness comes with throat tightness, switch immediately to lip trills to lower laryngeal tension."
+  },
+  "wobble": {
+    "label": "Pitch Wobble (Unstable Pitch)",
+    "symptom": "Pitch fluctuates irregularly up and down while holding a single note.",
+    "cause": "Uneven airflow or extrinsic tension in the jaw and tongue root disturbs steady vocal fold oscillation.",
+    "tips": [
+      "Hold the note for 2 seconds on a lip trill with steady, warm airflow—like breathing gently onto the back of your hand.",
+      "Check that the tip of your tongue rests lightly behind your lower front teeth so the tongue root does not pull back.",
+      "Slow the tempo by 10% and practice drawing the middle 0.5 seconds of each note as a flat, steady line."
+    ],
+    "recommended_exercise": "lip_trill_glide",
+    "safety_note": "If instability comes from vocal fatigue, drink water and rest for at least 1 minute."
+  },
+  "breathy": {
+    "label": "Breathy Tone (Weak Closure)",
+    "symptom": "Airflow noise rises relative to harmonics (low HNR) and H1-H2 increases, making the tone airy and unfocused.",
+    "cause": "Incomplete glottal closure lowers the closed quotient and allows unphonated air to leak through.",
+    "tips": [
+      "Pair the vowel with a plosive or nasal consonant ('ba-ba' or 'mum-mum') to cue clean vocal fold contact.",
+      "Start with a quiet, buzzy 'ng' hum felt around the nose bridge, then slightly open your mouth into the vowel without losing the buzz.",
+      "Avoid leaking an 'h' breath before the note; start cleanly on the vowel with a simultaneous onset."
+    ],
+    "recommended_exercise": "five_tone",
+    "safety_note": "Never slam the folds together like a hard cough to force closure."
+  },
+  "strain": {
+    "label": "Over-Tension / Pressed Voice",
+    "symptom": "Low H1-H2 combined with excessive loudness above the passaggio indicates pressed, strained phonation.",
+    "cause": "Excessive CVT-style curbing/belting pressure or extrinsic neck muscle engagement pushes glottal adduction past a safe threshold.",
+    "tips": [
+      "Lower your volume by 30% right now and pass through the same phrase twice on a light lip trill or 'oo' hum with zero force.",
+      "Before reaching the high note, drop your jaw about 1 cm and narrow the vowel from 'ah' toward 'uh/oo' to reduce vocal load.",
+      "If you feel any stiffness or soreness in your throat, stop high-note practice for today and rest your voice."
+    ],
+    "recommended_exercise": "lip_trill_glide",
+    "safety_note": "Warning: Clear signs of pressed strain detected. Never push louder—back off intensity immediately or rest."
+  },
+  "dropout": {
+    "label": "Voice Dropout (Unvoiced Gap)",
+    "symptom": "Sound briefly cuts out mid-note and resumes.",
+    "cause": "Breath flow pauses or the vocal folds momentarily stall from under- or over-pressure just before a register shift.",
+    "tips": [
+      "Glide through the gap point on a voiced fricative like 'z' or 'v' so airflow never stops.",
+      "Connect notes smoothly in legato (~0.05s glide) rather than detaching between pitches.",
+      "Prepare your jaw and lip shape early instead of shifting them suddenly on pitch leaps."
+    ],
+    "recommended_exercise": "octave_siren",
+    "safety_note": "When the tone drops out, do not squeeze to restart it—pause and restart lightly from the beginning."
+  },
+  "rasp": {
+    "label": "Rough / Raspy Tone (HNR Drop)",
+    "symptom": "Vocal fold periodicity breaks down, producing a rough or hoarse noise spike.",
+    "cause": "Aperiodic vibration caused by false-fold engagement, dryness, or accumulated vocal fatigue.",
+    "tips": [
+      "Sip warm water, then gently warm down for 30 seconds on an easy 'mm~' hum in your comfortable mid-low range.",
+      "Do a gentle siren with your tongue resting lightly over your lower lip to release throat constriction.",
+      "If roughness persists, stop strenuous singing and take at least 15 minutes of vocal rest."
+    ],
+    "recommended_exercise": "lip_trill_glide",
+    "safety_note": "Caution: Vocal fatigue or roughness detected. Stick to light humming or lip trills and avoid heavy singing."
+  },
+  "late": {
+    "label": "Late Timing (Delayed Entry)",
+    "symptom": "Note entries lag more than 150 ms behind the reference phrase.",
+    "cause": "Late inhalation or delayed onset preparation pushes the phrase behind the beat.",
+    "tips": [
+      "Breathe in comfortably on beat 3 of the count-in, pause poised on beat 4, and release right on beat 1.",
+      "Avoid adding a breathy 'h' before the first note; enter directly on the vowel."
+    ],
+    "recommended_exercise": "bridge_phrase",
+    "safety_note": "Shift your breath timing earlier rather than jutting your chin forward to catch up."
+  },
+  "early": {
+    "label": "Early Timing (Rushed Entry)",
+    "symptom": "Note entries arrive more than 150 ms ahead of the reference phrase.",
+    "cause": "Tension ahead of high or difficult phrases triggers premature vocal onset.",
+    "tips": [
+      "Tap the beat lightly with your foot or finger during the count-in and wait until the full beat lands before singing.",
+      "Keep the throat relaxed before entry and place the first note lightly right on the beat."
+    ],
+    "recommended_exercise": "bridge_phrase",
+    "safety_note": "Maintain a calm, steady breathing rhythm."
+  },
+  "scooped": {
+    "label": "Pitch Scoop (Low Onset Slide)",
+    "symptom": "The first ~100 ms starts below target pitch and slides up late.",
+    "cause": "Habit of dragging chest weight up from below instead of pre-setting vocal fold tension for the target pitch.",
+    "tips": [
+      "Hear the exact pitch silently in your head first, then land gently on top of the note as if stepping down onto it.",
+      "Repeat the phrase 3 times starting on 'n' or 'm' right at the target pitch before opening into the vowel."
+    ],
+    "recommended_exercise": "nay_bridge",
+    "safety_note": "Scooping forcefully from below increases subglottal pressure; land lightly from above."
+  },
+  "low_sfr": {
+    "label": "Low Forward Resonance (3 kHz Ring)",
+    "symptom": "Low energy in the 2.5–4 kHz band makes the tone sound dull or held back.",
+    "cause": "Insufficient epiglottic funnel / bright forward resonance (twang) for clear mixed voice projection.",
+    "tips": [
+      "Blend about 20% light, buzzy forward twang like 'nay' or 'ya' felt behind the nose and cheekbones.",
+      "Keep the mouth vertical rather than wide, and slightly lift the upper lip to reveal a hint of upper teeth for natural 3 kHz clarity."
+    ],
+    "recommended_exercise": "nay_bridge",
+    "safety_note": "Do not force volume; tune a crisp, clear ring at a gentle volume."
+  },
+  "heavy_chest_above_passaggio": {
+    "label": "Heavy Chest Above Passaggio",
+    "symptom": "Low H1-H2 above the bridge indicates carrying heavy chest weight too high.",
+    "cause": "Failure to gradually shift toward head-voice muscle (CT) dominance as pitch ascends past the bridge.",
+    "tips": [
+      "Starting just below your bridge, swap wide 'ah' vowels for narrower 'oo' or 'oh' vowels to transition smoothly into mix.",
+      "Run the 1.5-octave scale lightly at 50% volume to practice releasing excess chest weight."
+    ],
+    "recommended_exercise": "octave_half_scale",
+    "safety_note": "Dragging heavy weight into high notes quickly leads to strain—lighten the tone by ~30%."
+  },
+  "octave_error": {
+    "label": "Octave Mismatch",
+    "symptom": "Sung an octave higher or lower than the reference key.",
+    "cause": "The selected practice key does not match your comfortable vocal range or octave orientation slipped.",
+    "tips": [
+      "Adjust the root key by 3–5 semitones on the Practice page, or re-run the Range Test to auto-set your key.",
+      "Play the reference guide first and match the starting pitch on a light lip trill before recording."
+    ],
+    "recommended_exercise": "five_tone",
+    "safety_note": "Never force your voice to match a key that sits uncomfortably high."
+  },
+  "good_general": {
+    "label": "Balanced Mixed Voice",
+    "symptom": "Pitch accuracy and vocal fold closure balance are solid overall.",
+    "cause": "Airflow pressure and glottal adduction worked together smoothly to sustain a steady mix across the bridge.",
+    "tips": [
+      "Keep this light, clear sensation while bumping the tempo by 10% or stepping up one semitone.",
+      "Try the Bridge Highlight Phrase exercise to test whether this balance holds in a realistic song melody."
+    ],
+    "recommended_exercise": "bridge_phrase",
+    "safety_note": "Even on great vocal days, avoid singing high notes continuously for over 20 minutes and stay hydrated."
+  }
+}

@@ -1,0 +1,36 @@
+import { defineDict } from '../index';
+
+export const appDict = defineDict({
+  ko: {
+    navHome: '홈',
+    navCalibration: '마이크 맞추기',
+    navRange: '음역 테스트',
+    navPractice: '연습하기',
+    navAnalyze: '노래·자유 분석',
+    navHistory: '연습 기록',
+    navSettings: '설정',
+    expertOn: '전문가 수치 ON',
+    expertOff: '쉬운 설명 모드',
+    expertTitle: '어려운 음향 수치(HNR, SFR, cents 등)를 함께 표시할지 전환합니다',
+    menuOpen: '메뉴 열기',
+    menuClose: '메뉴 닫기',
+    langSwitchLabel: 'EN',
+    langSwitchTitle: 'Switch to English',
+  },
+  en: {
+    navHome: 'Home',
+    navCalibration: 'Mic Setup',
+    navRange: 'Range Test',
+    navPractice: 'Practice',
+    navAnalyze: 'Song & Solo',
+    navHistory: 'History',
+    navSettings: 'Settings',
+    expertOn: 'Expert Metrics ON',
+    expertOff: 'Simple Mode',
+    expertTitle: 'Toggle technical acoustic metrics (HNR, SFR, cents, etc.)',
+    menuOpen: 'Open navigation menu',
+    menuClose: 'Close navigation menu',
+    langSwitchLabel: '한국어',
+    langSwitchTitle: '한국어로 전환',
+  },
+});

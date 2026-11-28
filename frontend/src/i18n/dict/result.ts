@@ -1,0 +1,36 @@
+import { defineDict } from '../index';
+
+export const resultDict = defineDict({
+  ko: {
+    loading: '분석 결과를 불러오는 중...',
+    promotedMsg: '내 베스트 소절로 저장되었습니다: "{name}"',
+    title: '발성 분석 & 교정 결과',
+    duration: '길이 {dur}초',
+    retryBtn: '↻ 교정 팁 보고 바로 다시 부르기',
+    promoteBtn: '★ 이 녹음을 가이드로 저장',
+    qualityTitle: '녹음 상태 알림:',
+    eventsTitle: '집중 교정이 필요한 포인트 ({count}곳 · 누르면 비교 재생 구간 선택)',
+    secTag: '[{t}초]',
+    diffTitle: '방금 전 연습과 달라진 점',
+    improvedLabel: '좋아진 부분',
+    noImproved: '비슷한 수준을 유지했습니다',
+    regressedLabel: '조금 아쉬운 부분',
+    noRegressed: '떨어진 부분 없음',
+  },
+  en: {
+    loading: 'Loading analysis results...',
+    promotedMsg: 'Saved as a reference guide: "{name}"',
+    title: 'Vocal Analysis & Coaching Results',
+    duration: 'Duration {dur}s',
+    retryBtn: '↻ Retry With These Tips',
+    promoteBtn: '★ Save Take as Guide',
+    qualityTitle: 'Recording Quality Notice:',
+    eventsTitle: 'Focus Points ({count} · tap to select A/B loop window)',
+    secTag: '[{t}s]',
+    diffTitle: 'Changes Since Previous Take',
+    improvedLabel: 'Improved',
+    noImproved: 'Held a similar level overall',
+    regressedLabel: 'Needs Attention',
+    noRegressed: 'No regressions detected',
+  },
+});
